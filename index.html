@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>龙裔启动器 · v0.8.7 朋友版三块移植与公共作品库</title>
-  <meta name="description" content="DragonLauncher 龙裔启动器：蓝盾 Radmin 联机、陶瓦联机、UPnP 直连、3D 皮肤、实例分组、截图编辑、主题库与外置登录，为和朋友一起玩准备的 Minecraft 启动器。下载 v0.8.7 朋友版三块移植版或历史版本，另发安卓手机版（arm64 APK）；主题与角色皮肤都可以在线安装。">
+  <title>龙裔启动器 · v0.8.8 全量修复与公共作品库</title>
+  <meta name="description" content="DragonLauncher 龙裔启动器：蓝盾 Radmin 联机、陶瓦联机、UPnP 直连、3D 皮肤、实例分组、截图编辑、主题库与外置登录，为和朋友一起玩准备的 Minecraft 启动器。下载 v0.8.8 全量修复版或历史版本，另发安卓手机版（arm64 APK）；主题与角色皮肤都可以在线安装。">
   <meta name="theme-color" content="#f3f6fa">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -45,9 +45,9 @@
         <div class="hero-copy">
           <p class="eyebrow"><span></span>FRIEND-BUILT · FOR DISTANT FRIENDS</p>
           <h1>和朋友，<br><em>在同一个世界。</em></h1>
-          <p class="hero-lead">一个为远程联机准备的 Minecraft 启动器。v0.8.7 从朋友版移植三块能力：多游戏目录与版本选择器、Radmin 探测与朋友的世界、右上角下载校验浮层；v0.8.6 起的后台 IO 池、缓存懒加载、可滚动导航、一键更新、SHA256 校验与 3px 细手臂模型全部保留；主题与角色皮肤可以直接从下载站装进启动器。</p>
+          <p class="hero-lead">一个为远程联机准备的 Minecraft 启动器。v0.8.8 按 v0.8.7 全量审计的结论集中修复：账号令牌与 API Key 改密文落盘、损坏配置先备份再回退；下载补大小与哈希校验、半成品自动清理；启动加单飞锁、Java 走六级选择链；关窗前确认并收口后台任务。v0.8.7 的多游戏目录、Radmin 探测、下载校验浮层与既有主题皮肤库全部保留；主题与角色皮肤可以直接从下载站装进启动器。</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://github.com/yeco2656-jpg/dragonlauncher/releases/download/v0.8.7/DragonLauncher-v0.8.7.zip">下载 v0.8.7 <span>34.6 MB</span></a>
+            <a class="btn btn-primary" href="https://github.com/yeco2656-jpg/dragonlauncher/releases/download/v0.8.8/DragonLauncher-v0.8.8.zip">下载 v0.8.8 <span>45.0 MB</span></a>
             <a class="btn btn-ghost" href="#themes">先看十二套主题</a>
             <a class="btn btn-ghost" href="#android">手机版 APK <span>167 MB</span></a>
           </div>
@@ -60,9 +60,9 @@
 
         <div class="hero-shot">
           <div class="shot-frame">
-            <img src="assets/preview-v86.png" alt="龙裔启动器 v0.8.7 游戏库：页面秒开，左侧导航与版本号正常" width="1080" height="680">
+            <img src="assets/preview-v88.png" alt="龙裔启动器 v0.8.8 游戏库：左侧导航、继续玩卡片与实例列表" width="1080" height="677">
           </div>
-          <div class="shot-caption"><span class="live-dot"></span>v0.8.7 朋友版三块移植版 · 实际运行界面</div>
+          <div class="shot-caption"><span class="live-dot"></span>v0.8.8 全量修复版 · 实际运行界面</div>
           <div class="shot-chip">
             <strong>12 套主题 · 在线扩展</strong>
             <span>装一个主题包，壁纸和配色一起换</span>
@@ -491,13 +491,32 @@
       <div class="section-head reveal">
         <p class="kicker">下载</p>
         <h2>十三个电脑版，<br>外加一个手机版。</h2>
-        <p class="section-sub">v0.8.7 朋友版三块移植版是当前推荐；v0.8.6 点击不再卡顿版、v0.8.4 导航修复版、v0.8.3 一键更新版、v0.8.2 自动更新版、v0.8.1 皮肤修复版、v0.8.0 体验收口版、v0.7.0 实例管理版（补发）、v0.6.0 联机增强版、v0.4.0 主题库版、v0.3.0 双主题版和 v0.1.0 朋友原版作为历史版本保留。压缩包都挂在 GitHub Release 上，解压即用。手机版是另一条线：基于 FCL 1.3.4.8 定制的 arm64 APK，包名独立，可以和电脑版同时用。</p>
+        <p class="section-sub">v0.8.8 全量修复版是当前推荐；v0.8.7 朋友版三块移植版、v0.8.6 点击不再卡顿版、v0.8.4 导航修复版、v0.8.3 一键更新版、v0.8.2 自动更新版、v0.8.1 皮肤修复版、v0.8.0 体验收口版、v0.7.0 实例管理版（补发）、v0.6.0 联机增强版、v0.4.0 主题库版、v0.3.0 双主题版和 v0.1.0 朋友原版作为历史版本保留。压缩包都挂在 GitHub Release 上，解压即用。手机版是另一条线：基于 FCL 1.3.4.8 定制的 arm64 APK，包名独立，可以和电脑版同时用。</p>
       </div>
 
       <div class="download-grid">
         <article class="download-card featured reveal">
           <div class="card-top">
-            <span class="badge">推荐 · 朋友版移植</span>
+            <span class="badge">推荐 · 全量修复</span>
+            <span class="version">v0.8.8</span>
+          </div>
+          <h3>龙裔启动器 · 全量修复版</h3>
+          <p class="card-desc">在 v0.8.7 基础上集中修复审计发现的问题：账号令牌与 API Key 密文落盘，损坏的配置、账号、服务器档案先自动备份再回退默认；下载文件补大小与哈希校验，压缩包试开，半成品自动清理；启动按钮加单飞锁防重复触发，Java 选择改为「配置→自带 runtime/java17→已下载 Java→系统→当前 JVM→可自动下载」的多级链路；关窗前确认并收口后台任务；整合包导入改落实例目录，冲突先备份再迁入；UPnP 映射按有限租期续租；http 主题/皮肤链接二次确认；修正皮肤 slim 手臂判定。界面英文目前只覆盖导航、顶栏、v0.8 新页面与常用按钮。v0.8.7 的多游戏目录、Radmin 探测、下载校验浮层与既有主题皮肤库全部保留。</p>
+          <dl class="file-meta">
+            <div><dt>文件</dt><dd>DragonLauncher-v0.8.8.zip</dd></div>
+            <div><dt>大小</dt><dd>45.0 MB</dd></div>
+            <div><dt>系统</dt><dd>Windows 10 / 11 x64</dd></div>
+          </dl>
+          <a class="btn btn-primary btn-wide" href="https://github.com/yeco2656-jpg/dragonlauncher/releases/download/v0.8.8/DragonLauncher-v0.8.8.zip">从 Release 下载</a>
+          <div class="sha-row">
+            <code>1665CC8C32454C2ACC94E441A99D9F2D77F89F09CE56C3473B39F22F9B88FAA9</code>
+            <button class="copy-btn" type="button" data-copy="1665CC8C32454C2ACC94E441A99D9F2D77F89F09CE56C3473B39F22F9B88FAA9">复制 SHA256</button>
+          </div>
+        </article>
+
+        <article class="download-card reveal">
+          <div class="card-top">
+            <span class="badge">朋友版移植</span>
             <span class="version">v0.8.7</span>
           </div>
           <h3>龙裔启动器 · 朋友版三块移植版</h3>
@@ -805,7 +824,7 @@
         </details>
         <details class="reveal">
           <summary>手机版和电脑版是什么关系，能一起联机吗？</summary>
-          <p>手机版是另发的一个安装包（Android 8.0 以上、只含 arm64），底层是 FCL，和电脑版的 JavaFX 不是同一套代码，版本号也不通用，别拿 1.3.4.8 去对 v0.8.7。联机可以一起玩：电脑端在「联机」页开一个 Terracotta 房间，手机端加入同一个房间；或者两端各装 EasyTier、填同一个网络名。没有正版账号时把 <code>online-mode</code> 关掉，用离线名进。两端模组要完全一致，这是联机失败最常见的原因。</p>
+          <p>手机版是另发的一个安装包（Android 8.0 以上、只含 arm64），底层是 FCL，和电脑版的 JavaFX 不是同一套代码，版本号也不通用，别拿 1.3.4.8 去对 v0.8.8。联机可以一起玩：电脑端在「联机」页开一个 Terracotta 房间，手机端加入同一个房间；或者两端各装 EasyTier、填同一个网络名。没有正版账号时把 <code>online-mode</code> 关掉，用离线名进。两端模组要完全一致，这是联机失败最常见的原因。</p>
         </details>
         <details class="reveal">
           <summary>为什么朋友原版会 SSL 握手失败？</summary>
@@ -839,7 +858,7 @@
         <p class="kicker">KEEP IN TOUCH</p>
         <h2>朋友在远方，<br>世界可以很近。</h2>
         <div class="closing-actions">
-          <a class="btn btn-primary" href="https://github.com/yeco2656-jpg/dragonlauncher/releases/download/v0.8.7/DragonLauncher-v0.8.7.zip">下载 v0.8.7</a>
+          <a class="btn btn-primary" href="https://github.com/yeco2656-jpg/dragonlauncher/releases/download/v0.8.8/DragonLauncher-v0.8.8.zip">下载 v0.8.8</a>
           <a class="btn btn-ghost" href="#library">上传 / 下载作品</a>
         </div>
       </div>
